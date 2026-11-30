@@ -1,0 +1,12 @@
+{
+  "appId": "com.mushaf.app",
+  "appName": "القرآن الكريم",
+  "webDir": "public",
+  "server": {
+    "androidScheme": "https"
+  },
+  "backgroundColor": "#030726",
+  "android": {
+    "allowMixedContent": false
+  }
+}
